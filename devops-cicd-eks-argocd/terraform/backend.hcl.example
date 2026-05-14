@@ -1,0 +1,6 @@
+# Copy to backend.hcl and update values.
+bucket         = "my-tf-state-bucket"
+key            = "devops-assignment/eks/terraform.tfstate"
+region         = "us-east-1"
+dynamodb_table = "terraform-locks"
+encrypt        = true
